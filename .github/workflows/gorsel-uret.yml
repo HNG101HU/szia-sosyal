@@ -1,0 +1,33 @@
+name: Görselleri üret
+
+# Kuyruğa yeni dosya gelince (PR dalında) görselleri üretir ve aynı dala ekler.
+on:
+  push:
+    paths:
+      - 'kuyruk/**'
+      - 'scripts/gorsel-uret.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Görselleri üret
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: for f in kuyruk/*.json; do node scripts/gorsel-uret.mjs "$f"; done
+      - name: Değişiklik varsa ekle
+        run: |
+          git config user.name "szia-sosyal"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gorseller kuyruk
+          git diff --cached --quiet || (git commit -m "Görseller güncellendi" && git push)

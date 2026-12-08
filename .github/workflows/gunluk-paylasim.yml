@@ -1,0 +1,43 @@
+name: Günlük paylaşım
+
+on:
+  schedule:
+    - cron: '0 17 * * *' # her gün 17:00 UTC = 20:00 Türkiye, 18:00 Macaristan (kış)
+  workflow_dispatch:
+    inputs:
+      tarih:
+        description: 'Tarih (YYYY-AA-GG, boş = bugün)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: paylasim
+
+jobs:
+  paylas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Paylaş
+        env:
+          YAYIN: ${{ vars.YAYIN }} # Ayarlar > Variables'ta YAYIN=evet olana kadar deneme modu
+          IG_KULLANICI_ID: ${{ secrets.IG_KULLANICI_ID }}
+          META_SAYFA_ID: ${{ secrets.META_SAYFA_ID }}
+          META_SAYFA_JETONU: ${{ secrets.META_SAYFA_JETONU }}
+          THREADS_KULLANICI_ID: ${{ secrets.THREADS_KULLANICI_ID }}
+          THREADS_JETONU: ${{ secrets.THREADS_JETONU }}
+          BLUESKY_KULLANICI: ${{ secrets.BLUESKY_KULLANICI }}
+          BLUESKY_UYGULAMA_SIFRESI: ${{ secrets.BLUESKY_UYGULAMA_SIFRESI }}
+        run: node scripts/paylas.mjs ${{ inputs.tarih }}
+      - name: Yayın kaydını sakla
+        if: always()
+        run: |
+          git config user.name "szia-sosyal"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yayin-kaydi.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Yayın kaydı $(date -u +%F)" && git push)

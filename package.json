@@ -1,0 +1,14 @@
+{
+  "name": "szia-sosyal",
+  "private": true,
+  "type": "module",
+  "description": "Szia: Macarca Öğren günlük sosyal medya paylaşımları",
+  "scripts": {
+    "kuyruk": "node scripts/kuyruk-olustur.mjs",
+    "gorsel": "node scripts/gorsel-uret.mjs",
+    "paylas": "node scripts/paylas.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.63.0"
+  }
+}

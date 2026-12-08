@@ -1,0 +1,24 @@
+name: Threads jetonunu yenile
+
+# Threads jetonu 60 günde biter; ayda bir yenileyip gizli değişkene geri yazar.
+# Gerekli: SECRET_YAZMA_JETONU = bu depoya "Secrets: write" izni olan ince ayarlı GitHub jetonu (ücretsiz).
+on:
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+jobs:
+  yenile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Yenile ve kaydet
+        env:
+          ESKI: ${{ secrets.THREADS_JETONU }}
+          GH_TOKEN: ${{ secrets.SECRET_YAZMA_JETONU }}
+        run: |
+          if [ -z "$ESKI" ] || [ -z "$GH_TOKEN" ]; then echo "Threads ya da yazma jetonu yok, atlandı."; exit 0; fi
+          YENI=$(curl -fsS "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=$ESKI" | jq -r .access_token)
+          echo "::add-mask::$YENI"
+          test -n "$YENI" && test "$YENI" != null
+          gh secret set THREADS_JETONU --repo "$GITHUB_REPOSITORY" --body "$YENI"
+          echo "Threads jetonu yenilendi."
