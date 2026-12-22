@@ -1,14 +1,14 @@
 [
- "c:A számlát, kérem.",
- "c:Fáj a fejem.",
- "k:kesik",
- "k:konnyu",
- "o:bicska",
- "o:kave",
- "o:kicsi",
+ "c:Elnézést, hol van a megálló?",
+ "c:Jó étvágyat!",
+ "k:cica",
+ "k:mondat",
+ "o:b1-u10-zseb",
+ "o:oroszlan",
  "o:papucs",
- "q:a2-hat",
- "q:a2-megittam",
- "t:stress",
- "t:ty"
+ "o:sepru",
+ "q:a2-biztosan",
+ "q:a2-e-mail",
+ "t:double-consonant",
+ "t:stress"
 ]

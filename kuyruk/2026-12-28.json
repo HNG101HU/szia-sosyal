@@ -1,0 +1,375 @@
+[
+  {
+    "tarih": "2026-12-28",
+    "tur": "gunun_kelimesi",
+    "baslik": "Günün kelimesi",
+    "kelime": {
+      "id": "mondat",
+      "hu": "mondat",
+      "tr": "cümle",
+      "okunus": "mon-dat",
+      "ornek_hu": "Rövid mondat.",
+      "ornek_tr": "Kısa cümle.",
+      "ortak": false,
+      "seviye": "A1"
+    },
+    "metin": "Günün kelimesi: mondat\nOkunuşu: mon-dat\nAnlamı: cümle\n\nÖrnek: Rövid mondat.\nKısa cümle.\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar",
+    "kisa": "Günün kelimesi: mondat [mon-dat] = cümle\n\nRövid mondat.\nKısa cümle.\n\n#macarca #dilöğren",
+    "gorseller": [
+      "gorseller/2026-12-28/1.jpg",
+      "gorseller/2026-12-28/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2026-12-29",
+    "tur": "ortak_kelime",
+    "baslik": "Ortak kelime",
+    "kelime": {
+      "id": "sepru",
+      "hu": "seprű",
+      "tr": "süpürge",
+      "okunus": "şep-rűű",
+      "ortak": true,
+      "ortak_not": "seprű ↔ süpürge. Aynı eski Türkçe kökten (süpür-).",
+      "donem": "eski_turkce",
+      "seviye": "A1"
+    },
+    "donem": "Eski Türkçeden",
+    "metin": "Macarca seprű, Türkçe süpürge 🤝\n\nseprű ↔ süpürge. Aynı eski Türkçe kökten (süpür-).\n\nMacarcada Türkçeyle bağı olan pek çok kelime var. Hangisini biliyordun? Yorumlara yaz.\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar #ortakkelimeler",
+    "kisa": "Macarca seprű = Türkçe süpürge 🤝\n\nseprű ↔ süpürge. Aynı eski Türkçe kökten (süpür-).\n\n#macarca #türkçe",
+    "gorseller": [
+      "gorseller/2026-12-29/1.jpg",
+      "gorseller/2026-12-29/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2026-12-30",
+    "tur": "kalip_cumle",
+    "baslik": "Restoran ve kafe",
+    "cumle": {
+      "hu": "Jó étvágyat!",
+      "tr": "Afiyet olsun!",
+      "okunus": "yoo eet-vaa-dyat",
+      "kategori": "Restoran ve kafe"
+    },
+    "metin": "Restoran ve kafe: işine yarayacak bir cümle\n\n🇭🇺 Jó étvágyat!\n🗣️ yoo eet-vaa-dyat\n🇹🇷 Afiyet olsun!\n\nKaydet, Macaristan'da lazım olur.\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar",
+    "kisa": "🇭🇺 Jó étvágyat!\n🗣️ yoo eet-vaa-dyat\n🇹🇷 Afiyet olsun!\n\n#macarca #macaristan",
+    "gorseller": [
+      "gorseller/2026-12-30/1.jpg",
+      "gorseller/2026-12-30/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2026-12-31",
+    "tur": "quiz",
+    "baslik": "Mini quiz",
+    "kelime": {
+      "id": "a2-biztosan",
+      "hu": "biztosan",
+      "tr": "kesinlikle / mutlaka",
+      "okunus": "biz-to-şan",
+      "ortak": false,
+      "seviye": "A2"
+    },
+    "secenekler": [
+      "kâse / servis kabı",
+      "kesinlikle / mutlaka",
+      "gece"
+    ],
+    "dogru": "B",
+    "metin": "Mini quiz: \"biztosan\" ne demek?\n\nA) kâse / servis kabı\nB) kesinlikle / mutlaka\nC) gece\n\nCevabını yorumlara yaz, doğru cevap ikinci görselde 👉\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar #quiz",
+    "kisa": "Mini quiz: \"biztosan\" ne demek?\n\nA) kâse / servis kabı\nB) kesinlikle / mutlaka\nC) gece\n\nCevabı yaz, doğrusu görselde 👇",
+    "gorseller": [
+      "gorseller/2026-12-31/1.jpg",
+      "gorseller/2026-12-31/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-01",
+    "tur": "ortak_kelime",
+    "baslik": "Ortak kelime",
+    "kelime": {
+      "id": "oroszlan",
+      "hu": "oroszlán",
+      "tr": "aslan",
+      "okunus": "o-ros-laan",
+      "ornek_hu": "Az oroszlán erős.",
+      "ornek_tr": "Aslan güçlü.",
+      "ortak": true,
+      "ortak_not": "oroszlán ↔ arslan / aslan. Eski Türkçe „arslan” kökünden.",
+      "donem": "eski_turkce",
+      "seviye": "A1"
+    },
+    "donem": "Eski Türkçeden",
+    "metin": "Macarca oroszlán, Türkçe aslan 🤝\n\noroszlán ↔ arslan / aslan. Eski Türkçe „arslan” kökünden.\n\nMacarcada Türkçeyle bağı olan pek çok kelime var. Hangisini biliyordun? Yorumlara yaz.\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar #ortakkelimeler",
+    "kisa": "Macarca oroszlán = Türkçe aslan 🤝\n\noroszlán ↔ arslan / aslan. Eski Türkçe „arslan” kökünden.\n\n#macarca #türkçe",
+    "gorseller": [
+      "gorseller/2027-01-01/1.jpg",
+      "gorseller/2027-01-01/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-02",
+    "tur": "okunus",
+    "baslik": "Okunuş ipucu",
+    "tuzak": {
+      "id": "stress",
+      "title_tr": "Vurgu ilk hecede",
+      "body_tr": "Macarcada vurgu her zaman kelimenin ilk hecesindedir; uzun kelimelerde de, özel adlarda da. „Budapest” BU-da-pest okunur.",
+      "examples": [
+        "magyarorszag",
+        "koszonom",
+        "viszontlatasra",
+        "budapest"
+      ],
+      "ornekler": [
+        {
+          "hu": "Magyarország",
+          "tr": "Macaristan",
+          "okunus": "ma-dyar-or-saag"
+        },
+        {
+          "hu": "Köszönöm.",
+          "tr": "Teşekkür ederim.",
+          "okunus": "kö-sö-nöm"
+        },
+        {
+          "hu": "Viszontlátásra!",
+          "tr": "Görüşmek üzere! (resmî)",
+          "okunus": "vi-sont-laa-taaş-ra"
+        },
+        {
+          "hu": "Budapest",
+          "tr": "Budapeşte",
+          "okunus": "bu-da-peşt"
+        }
+      ]
+    },
+    "metin": "Okunuş ipucu: Vurgu ilk hecede\n\nMacarcada vurgu her zaman kelimenin ilk hecesindedir; uzun kelimelerde de, özel adlarda da. „Budapest” BU-da-pest okunur.\n\nMagyarország [ma-dyar-or-saag] = Macaristan\nKöszönöm. [kö-sö-nöm] = Teşekkür ederim.\nViszontlátásra! [vi-sont-laa-taaş-ra] = Görüşmek üzere! (resmî)\nBudapest [bu-da-peşt] = Budapeşte\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar #telaffuz",
+    "kisa": "Okunuş ipucu: Vurgu ilk hecede\n\nMacarcada vurgu her zaman kelimenin ilk hecesindedir; uzun kelimelerde de, özel adlarda da. „Budapest” BU-da-pest okunur.",
+    "gorseller": [
+      "gorseller/2027-01-02/1.jpg",
+      "gorseller/2027-01-02/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-03",
+    "tur": "haftalik",
+    "baslik": "Haftanın tekrarı",
+    "kelimeler": [
+      {
+        "hu": "mondat",
+        "tr": "cümle"
+      },
+      {
+        "hu": "seprű",
+        "tr": "süpürge"
+      },
+      {
+        "hu": "Jó étvágyat!",
+        "tr": "Afiyet olsun!"
+      },
+      {
+        "hu": "biztosan",
+        "tr": "kesinlikle / mutlaka"
+      },
+      {
+        "hu": "oroszlán",
+        "tr": "aslan"
+      }
+    ],
+    "metin": "Bu haftanın kelimeleri, hepsini hatırlıyor musun?\n\nmondat = cümle\nseprű = süpürge\nJó étvágyat! = Afiyet olsun!\nbiztosan = kesinlikle / mutlaka\noroszlán = aslan\n\nHer gün yeni bir kelime için takip et.\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar",
+    "kisa": "Haftanın tekrarı 🇭🇺\n\nmondat = cümle\nseprű = süpürge\nJó étvágyat! = Afiyet olsun!\nbiztosan = kesinlikle / mutlaka\noroszlán = aslan\n\n#macarca",
+    "gorseller": [
+      "gorseller/2027-01-03/1.jpg",
+      "gorseller/2027-01-03/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-04",
+    "tur": "gunun_kelimesi",
+    "baslik": "Günün kelimesi",
+    "kelime": {
+      "id": "cica",
+      "hu": "cica",
+      "tr": "kedi, kedicik",
+      "okunus": "tsi-tsa",
+      "ornek_hu": "Kicsi cica.",
+      "ornek_tr": "Küçük kedi.",
+      "ortak": false,
+      "seviye": "A1"
+    },
+    "metin": "Günün kelimesi: cica\nOkunuşu: tsi-tsa\nAnlamı: kedi, kedicik\n\nÖrnek: Kicsi cica.\nKüçük kedi.\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar",
+    "kisa": "Günün kelimesi: cica [tsi-tsa] = kedi, kedicik\n\nKicsi cica.\nKüçük kedi.\n\n#macarca #dilöğren",
+    "gorseller": [
+      "gorseller/2027-01-04/1.jpg",
+      "gorseller/2027-01-04/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-05",
+    "tur": "ortak_kelime",
+    "baslik": "Ortak kelime",
+    "kelime": {
+      "id": "papucs",
+      "hu": "papucs",
+      "tr": "terlik",
+      "okunus": "pa-puç",
+      "ortak": true,
+      "ortak_not": "papucs ↔ pabuç. Osmanlı Türkçesinden; Macarcada „terlik” demek.",
+      "donem": "osmanli",
+      "seviye": "A1"
+    },
+    "donem": "Osmanlı döneminden",
+    "metin": "Macarca papucs, Türkçe terlik 🤝\n\npapucs ↔ pabuç. Osmanlı Türkçesinden; Macarcada „terlik” demek.\n\nMacarcada Türkçeyle bağı olan pek çok kelime var. Hangisini biliyordun? Yorumlara yaz.\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar #ortakkelimeler",
+    "kisa": "Macarca papucs = Türkçe terlik 🤝\n\npapucs ↔ pabuç. Osmanlı Türkçesinden; Macarcada „terlik” demek.\n\n#macarca #türkçe",
+    "gorseller": [
+      "gorseller/2027-01-05/1.jpg",
+      "gorseller/2027-01-05/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-06",
+    "tur": "kalip_cumle",
+    "baslik": "Ulaşım",
+    "cumle": {
+      "hu": "Elnézést, hol van a megálló?",
+      "tr": "Affedersiniz, durak nerede?",
+      "kategori": "Ulaşım"
+    },
+    "metin": "Ulaşım: işine yarayacak bir cümle\n\n🇭🇺 Elnézést, hol van a megálló?\n🗣️ undefined\n🇹🇷 Affedersiniz, durak nerede?\n\nKaydet, Macaristan'da lazım olur.\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar",
+    "kisa": "🇭🇺 Elnézést, hol van a megálló?\n🗣️ undefined\n🇹🇷 Affedersiniz, durak nerede?\n\n#macarca #macaristan",
+    "gorseller": [
+      "gorseller/2027-01-06/1.jpg",
+      "gorseller/2027-01-06/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-07",
+    "tur": "quiz",
+    "baslik": "Mini quiz",
+    "kelime": {
+      "id": "a2-e-mail",
+      "hu": "e-mail",
+      "tr": "e-posta",
+      "okunus": "ii-meyl",
+      "ortak": true,
+      "ortak_not": "e-mail ↔ e-mail: ikisi de İngilizceden; Türkçede „e-posta” da denir.",
+      "donem": "diger",
+      "seviye": "A2"
+    },
+    "secenekler": [
+      "sağlıklı",
+      "stres",
+      "e-posta"
+    ],
+    "dogru": "C",
+    "metin": "Mini quiz: \"e-mail\" ne demek?\n\nA) sağlıklı\nB) stres\nC) e-posta\n\nCevabını yorumlara yaz, doğru cevap ikinci görselde 👉\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar #quiz",
+    "kisa": "Mini quiz: \"e-mail\" ne demek?\n\nA) sağlıklı\nB) stres\nC) e-posta\n\nCevabı yaz, doğrusu görselde 👇",
+    "gorseller": [
+      "gorseller/2027-01-07/1.jpg",
+      "gorseller/2027-01-07/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-08",
+    "tur": "ortak_kelime",
+    "baslik": "Ortak kelime",
+    "kelime": {
+      "id": "b1-u10-zseb",
+      "hu": "zseb",
+      "tr": "cep",
+      "okunus": "jeb",
+      "ornek_hu": "A kulcs a zsebemben van.",
+      "ornek_tr": "Anahtar cebimde.",
+      "ortak": true,
+      "ortak_not": "zseb ↔ cep: Osmanlı Türkçesi „ceb” (Arapça kökenli) Macarcaya geçti.",
+      "donem": "osmanli",
+      "seviye": "B1"
+    },
+    "donem": "Osmanlı döneminden",
+    "metin": "Macarca zseb, Türkçe cep 🤝\n\nzseb ↔ cep: Osmanlı Türkçesi „ceb” (Arapça kökenli) Macarcaya geçti.\n\nMacarcada Türkçeyle bağı olan pek çok kelime var. Hangisini biliyordun? Yorumlara yaz.\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar #ortakkelimeler",
+    "kisa": "Macarca zseb = Türkçe cep 🤝\n\nzseb ↔ cep: Osmanlı Türkçesi „ceb” (Arapça kökenli) Macarcaya geçti.\n\n#macarca #türkçe",
+    "gorseller": [
+      "gorseller/2027-01-08/1.jpg",
+      "gorseller/2027-01-08/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-09",
+    "tur": "okunus",
+    "baslik": "Okunuş ipucu",
+    "tuzak": {
+      "id": "double-consonant",
+      "title_tr": "Çift ünsüz",
+      "body_tr": "Çift yazılan ünsüz Türkçedeki gibi uzun söylenir (itt, ott, kettő). Anlamı değiştirebilir: kel = kalkar, kell = gerek.",
+      "examples": [
+        "itt",
+        "ott",
+        "ketto",
+        "a2-kell"
+      ],
+      "ornekler": [
+        {
+          "hu": "itt",
+          "tr": "burada",
+          "okunus": "itt"
+        },
+        {
+          "hu": "ott",
+          "tr": "orada",
+          "okunus": "ott"
+        },
+        {
+          "hu": "kettő",
+          "tr": "iki",
+          "okunus": "ket-tőő"
+        },
+        {
+          "hu": "kell",
+          "tr": "lazım / gerek",
+          "okunus": "kell"
+        }
+      ]
+    },
+    "metin": "Okunuş ipucu: Çift ünsüz\n\nÇift yazılan ünsüz Türkçedeki gibi uzun söylenir (itt, ott, kettő). Anlamı değiştirebilir: kel = kalkar, kell = gerek.\n\nitt [itt] = burada\nott [ott] = orada\nkettő [ket-tőő] = iki\nkell [kell] = lazım / gerek\n\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar #telaffuz",
+    "kisa": "Okunuş ipucu: Çift ünsüz\n\nÇift yazılan ünsüz Türkçedeki gibi uzun söylenir (itt, ott, kettő). Anlamı değiştirebilir: kel = kalkar, kell = gerek.",
+    "gorseller": [
+      "gorseller/2027-01-09/1.jpg",
+      "gorseller/2027-01-09/2.jpg"
+    ]
+  },
+  {
+    "tarih": "2027-01-10",
+    "tur": "haftalik",
+    "baslik": "Haftanın tekrarı",
+    "kelimeler": [
+      {
+        "hu": "cica",
+        "tr": "kedi, kedicik"
+      },
+      {
+        "hu": "papucs",
+        "tr": "terlik"
+      },
+      {
+        "hu": "Elnézést, hol van a megálló?",
+        "tr": "Affedersiniz, durak nerede?"
+      },
+      {
+        "hu": "e-mail",
+        "tr": "e-posta"
+      },
+      {
+        "hu": "zseb",
+        "tr": "cep"
+      }
+    ],
+    "metin": "Bu haftanın kelimeleri, hepsini hatırlıyor musun?\n\ncica = kedi, kedicik\npapucs = terlik\nElnézést, hol van a megálló? = Affedersiniz, durak nerede?\ne-mail = e-posta\nzseb = cep\n\nHer gün yeni bir kelime için takip et.\nSzia: Macarca Öğren uygulamasıyla her gün 5 dakika. App Store'da ücretsiz, link profilde.\n\n#macarca #macarcaöğren #macaristan #budapeşte #dilöğren #yabancıdil #magyar",
+    "kisa": "Haftanın tekrarı 🇭🇺\n\ncica = kedi, kedicik\npapucs = terlik\nElnézést, hol van a megálló? = Affedersiniz, durak nerede?\ne-mail = e-posta\nzseb = cep\n\n#macarca",
+    "gorseller": [
+      "gorseller/2027-01-10/1.jpg",
+      "gorseller/2027-01-10/2.jpg"
+    ]
+  }
+]
